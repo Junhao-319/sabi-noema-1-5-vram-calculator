@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://junhao-319.github.io/sabi-noema-1-5-vram-calculator/sitemap.xml
